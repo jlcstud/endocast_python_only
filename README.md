@@ -1,3 +1,11 @@
+This code finds the endocast region in CT scans without requiring 3D Slicer,
+while aiming to match the original 3D Slicer pipeline and run much faster.
+Typical processing times in our tests were approximately 10 seconds for a
+pre-cropped volume and 30 seconds for an uncropped volume; times depend on the
+input and hardware.
+
+![Example endocast mask overlaid on three axial CT slices](docs/figures/M11-1528_ds2_uncropped_axial.png)
+
 # Setup
 
 Create a Python 3.12 conda environment and install the runtime dependencies:
